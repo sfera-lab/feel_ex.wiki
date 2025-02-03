@@ -10,3 +10,7 @@ Accepted tokens examples:
 ## Recognising String
 
 ![image](https://github.com/user-attachments/assets/481111bd-6b02-4d22-bc31-2e93bea7b389)
+
+# Recognising comments 
+
+![image](https://github.com/user-attachments/assets/228731eb-62cf-4c10-86cb-66fb72a901f6)
